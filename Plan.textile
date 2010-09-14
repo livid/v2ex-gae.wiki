@@ -1,3 +1,3 @@
 2.4.0
 
-* Site Configuration in Backstage: title, description, domain (WORKING)
+* [BACKSTAGE] Site Configuration: Title, Slogan, Domain, Description (WORKING)
