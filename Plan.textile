@@ -7,3 +7,7 @@
 * *[BACKSTAGE]* Node Editor (WORKING)
 * *[BACKSTAGE]* Index Category Editor
 * *[BACKSTAGE]* Page Configuration
+
+2.5.0
+
+* *[MINISITE]* Minisite Manager
