@@ -1,5 +1,7 @@
 2.4.0
 
 * *[BACKSTAGE]* Site Configuration: Title, Slogan, Domain, Description (DONE in 2.3.10)
-* *[BACKSTAGE]* Memcache Remover (WORKING)
+* *[BACKSTAGE]* Memcache Remover (DONE in 2.3.10)
 * *[BACKSTAGE]* Home for Features (WORKING)
+* *[BACKSTAGE]* Section Editor (WORKING)
+* *[BACKSTAGE]* Node Editor (WORKING)
