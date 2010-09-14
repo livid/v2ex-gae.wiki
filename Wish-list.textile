@@ -1,1 +1,3 @@
 * show user tweets on profile page.
+* global setting for site name.
+* I18N support.
