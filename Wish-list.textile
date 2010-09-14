@@ -1,3 +1,4 @@
 * show user tweets on profile page.
 * global setting for (site_name,foot_links,ADs ...).
 * I18N support.
+* sidebar.html 
