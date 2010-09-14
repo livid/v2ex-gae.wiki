@@ -1,13 +1,12 @@
 2.4.0
 
-* *[BACKSTAGE]* Site Configuration: Title, Slogan, Domain, Description (DONE in 2.3.10)
-* *[BACKSTAGE]* Memcache Remover (DONE in 2.3.10)
-* *[BACKSTAGE]* Home for Features (WORKING)
-* *[BACKSTAGE]* Section Editor (DONE in 2.3.11)
-* *[BACKSTAGE]* Node Editor (WORKING)
-* *[BACKSTAGE]* Index Category Editor
+* -*[BACKSTAGE]* Site Configuration: Title, Slogan, Domain, Description (DONE in 2.3.10)-
+* -*[BACKSTAGE]* Memcache Remover (DONE in 2.3.10)-
+* -*[BACKSTAGE]* Section Editor (DONE in 2.3.11)-
+* *[BACKSTAGE]* Node Editor
+* *[BACKSTAGE]* Index Category Editor (WORKING)
 * *[BACKSTAGE]* Page Configuration
-* *[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)
+* -*[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)-
 
 2.5.0
 
