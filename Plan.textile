@@ -7,7 +7,7 @@
 * *[BACKSTAGE]* Node Editor (WORKING)
 * *[BACKSTAGE]* Index Category Editor
 * *[BACKSTAGE]* Page Configuration
-* *[BACKSTAGE]* Google Analytics ID Configuration
+* *[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)
 
 2.5.0
 
