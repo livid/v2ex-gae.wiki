@@ -12,3 +12,4 @@
 2.5.0
 
 * *[MINISITE]* Minisite Manager
+* *[MINISITE]* Markdown
