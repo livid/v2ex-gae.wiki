@@ -13,3 +13,4 @@
 
 * *[MINISITE]* Minisite Manager
 * *[MINISITE]* Markdown
+* *[BACKSTAGE]* Customizable Bottom Area
