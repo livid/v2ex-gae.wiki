@@ -5,7 +5,7 @@
 * -*[BACKSTAGE]* Section Editor (DONE in 2.3.11)-
 * *[BACKSTAGE]* Node Editor
 * -*[BACKSTAGE]* Index Category Editor (DONE in 2.3.13)-
-* *[BACKSTAGE]* Page Configuration
+* *[BACKSTAGE]* Bottom Links Configuration
 * -*[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)-
 
 2.5.0
