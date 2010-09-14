@@ -6,3 +6,4 @@
 * *[BACKSTAGE]* Section Editor (DONE in 2.3.11)
 * *[BACKSTAGE]* Node Editor (WORKING)
 * *[BACKSTAGE]* Index Category Editor
+* *[BACKSTAGE]* Page Configuration
