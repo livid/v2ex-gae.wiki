@@ -3,5 +3,5 @@
 * *[BACKSTAGE]* Site Configuration: Title, Slogan, Domain, Description (DONE in 2.3.10)
 * *[BACKSTAGE]* Memcache Remover (DONE in 2.3.10)
 * *[BACKSTAGE]* Home for Features (WORKING)
-* *[BACKSTAGE]* Section Editor (WORKING)
+* *[BACKSTAGE]* Section Editor (DONE in 2.3.11)
 * *[BACKSTAGE]* Node Editor (WORKING)
