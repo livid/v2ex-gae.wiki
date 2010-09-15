@@ -8,7 +8,7 @@
 * *[BACKSTAGE]* Bottom Links Configuration
 * -*[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)-
 * *[BACKSTAGE]* Topic Type
-* *[BACKSTAGE]* Permission Management (Who can create topic / Who can reply / Who can read / Who can register)
+
 
 2.5.0
 
@@ -18,3 +18,4 @@
 * *[BACKSTAGE]* Customizable Bottom Area
 * *[TWITTER]* Mobile Version
 * *[TWITTER]* Lists
+* *[BACKSTAGE]* Permission Management (Who can create topic / Who can reply / Who can read / Who can register)
