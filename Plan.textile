@@ -12,6 +12,7 @@
 
 * *[MINISITE]* Minisite Manager
 * *[MINISITE]* Markdown
+* *[MINISITE]* HTML
 * *[BACKSTAGE]* Customizable Bottom Area
 * *[TWITTER]* Mobile Version
 * *[TWITTER]* Lists
