@@ -8,7 +8,7 @@
 * *[BACKSTAGE]* Bottom Links Configuration
 * -*[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)-
 * *[BACKSTAGE]* Topic Type
-* *[SEO]* Canonical URL
+* -*[SEO]* Canonical URL (DONE in 2.3.14)-
 
 2.5.0
 
