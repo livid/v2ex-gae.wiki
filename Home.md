@@ -5,3 +5,7 @@ Project Babel 是一个用 Python 语言写成的，运行在 Google App Engine 
 ## [[Plan]]
 
 Project Babel 的最新开发计划及进展。
+
+## [[Users]]
+
+Sites that are powered by Project Babel 2.
