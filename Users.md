@@ -1,5 +1,7 @@
 Sites powered by Project Babel 2.
 
+Feel free to add your own site here.
+
 * **[V2EX](http://v2ex.appspot.com)** / Powered by latest development trunk (2000+ daily visits, 10000+ daily pageviews)
 * [AtF](http://allthefans.appspot.com) / All the fans come here
 * [@xinzhi #blog](http://999.appspot.com) / Enjoy the Project Babel as my blog platform
