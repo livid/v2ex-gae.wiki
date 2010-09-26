@@ -6,3 +6,4 @@ Sites powered by Project Babel 2.
 * [Fanhe](http://home.fanhe.org/) / Fanhe~
 * [GeeKaa](http://geekaa3.appspot.com/) /  Community for creative workers. More original feature is coming soon. GeeKaa = Geek's Amazing Art
 * [优惠券](http://youhuiquan123.appspot.com/) / 分享优惠券
+* [LuoShu](http://www.luoshu.org/) / 古洛書，算是個人博客吧。
