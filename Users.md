@@ -9,3 +9,4 @@ Feel free to add your own site here.
 * [GeeKaa](http://geekaa3.appspot.com/) /  Community for creative workers. More original feature is coming soon. GeeKaa = Geek's Amazing Art
 * [优惠券](http://youhuiquan123.appspot.com/) / 分享优惠券
 * [古洛書](http://www.luoshu.org/) / 古洛書，算是個人博客吧。
+* [苏州客](http://www.suzhouke.com/) / 新苏州人精神共享社区
