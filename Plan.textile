@@ -4,6 +4,7 @@
 * -*[BACKSTAGE]* Memcache Remover (DONE in 2.3.10)-
 * -*[BACKSTAGE]* Section Editor (DONE in 2.3.11)-
 * *[BACKSTAGE]* Node Editor
+* *[BACKSTAGE]* Node Avatar
 * -*[BACKSTAGE]* Index Category Editor (DONE in 2.3.13)-
 * *[BACKSTAGE]* Bottom Links Configuration
 * -*[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)-
