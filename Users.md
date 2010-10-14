@@ -12,3 +12,4 @@ Feel free to add your own site here.
 * [苏州客](http://www.suzhouke.com/) / 新苏州人精神共享社区
 * [17bo](http://www.17bo.com) / 博与微博那些事
 * [saMdeha](http://samdeha.appspot.com) / संदेह
+* [Micolog社区](http://bbs.xuming.net) / Micolog - Free blog for GAE
