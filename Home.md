@@ -9,3 +9,7 @@ Project Babel 的最新开发计划及进展。
 ## [[Users]]
 
 Sites that are powered by Project Babel 2.
+
+## [[FAQ]]
+
+中文FAQ
