@@ -6,8 +6,10 @@
 
 * 怎样在帖子中添加图片？
 
-    http://img.ly/
-    http://getcloudapp.com/
+    使用在线图片服务，然后将网址直接粘贴即可，注意网址的前后在粘贴的时候要留空格。  
+    目前支持的图片服务：  
+    <http://img.ly/>  
+    <http://getcloudapp.com/>
       
 * 怎样使用 Gravatar 头像？
 
