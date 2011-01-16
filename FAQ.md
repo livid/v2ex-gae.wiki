@@ -34,11 +34,15 @@
 
 * 为什么手机上不能注册？
 
- Mobile界面没有验证码，可以手动加上。此bug还未修复。
+  Mobile界面没有验证码，可以手动加上。此bug还未修复。
 
 * 怎样添加发帖快捷键 ctrl+enter ？
 
- 可以使用 tab+enter 。
+  可以使用 tab+enter 。
+
+* 更新到2.4.1后，后台链接消失
+
+  进入 Datastore Viewer，找到你自己的账户，将其 level 修改为 0 http://v2ex.appspot.com/t/5610
 
 ---
 参考来源：<https://babel2.jottit.com/> 
