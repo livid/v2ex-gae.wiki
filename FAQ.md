@@ -44,5 +44,9 @@
 
   进入 Datastore Viewer，找到你自己的账户，将其 level 修改为 0 http://v2ex.appspot.com/t/5610
 
+* 为何搜索无法使用？
+
+ 目前搜索组件还不完善，无法开源使用。 http://v2ex.appspot.com/t/3324
+
 ---
 参考来源：<https://babel2.jottit.com/> 
