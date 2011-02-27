@@ -34,19 +34,22 @@
 
 * 为什么手机上不能注册？
 
-  Mobile界面没有验证码，可以手动加上。此bug还未修复。
+ Mobile界面没有验证码，可以手动加上。此bug还未修复。
 
 * 怎样添加发帖快捷键 ctrl+enter ？
 
-  可以使用 tab+enter 。
+ 可以使用 tab+enter 。
 
-* 更新到2.4.1后，后台链接消失
+* 更新到2.4.1后，后台链接消失？
 
-  进入 Datastore Viewer，找到你自己的账户，将其 level 修改为 0 http://v2ex.appspot.com/t/5610
+ 进入 Datastore Viewer，找到你自己的账户，将其 level 修改为 0 http://v2ex.appspot.com/t/5610
 
 * 为何搜索无法使用？
 
  目前搜索组件还不完善，无法开源使用。 http://v2ex.appspot.com/t/3324
 
+* 使用 忘记密码 功能后报错？
+
+ 你需要在 main.py 里查找替换 v2ex.livid@gmail.com 这个字符串，换成你自己上传 PB2 的那个 Gmail 帐号。 http://www.v2ex.com/t/8840
 ---
 参考来源：<https://babel2.jottit.com/> 
