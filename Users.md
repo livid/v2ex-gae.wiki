@@ -13,3 +13,4 @@ Feel free to add your own site here.
 * [17bo](http://www.17bo.com) / 博与微博那些事
 * [saMdeha](http://samdeha.appspot.com) / संदेह
 * [Micolog社区](http://bbs.xuming.net) / Micolog - Free blog for GAE
+* [Sigma BBS](http://bbs.sigma.me) / Sigma BBS - An BBS focus on GAE and other cloudcomputing
