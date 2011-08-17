@@ -25,4 +25,5 @@
 
 2.6.0
 
-* [FEATURE] Member Birthday
+* *[FEATURE]* Member Birthday
+* *[FEATURE]* Savepoints
