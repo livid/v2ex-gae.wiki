@@ -27,3 +27,5 @@
 
 * *[FEATURE]* Member Birthday
 * *[FEATURE]* Savepoints
+* *[TWITTER]* Follow/Unfollow/Profile/Search
+* *[FEATURE]* Welcome Screen for New Install
