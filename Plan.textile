@@ -4,7 +4,7 @@
 * -*[BACKSTAGE]* Memcache Remover (DONE in 2.3.10)-
 * -*[BACKSTAGE]* Section Editor (DONE in 2.3.11)-
 * -*[BACKSTAGE]* Node Editor (DONE in 2.4.0)-
-* *[BACKSTAGE]* Node Avatar
+* -*[BACKSTAGE]* Node Avatar (DONE in 2.5.0)-
 * -*[BACKSTAGE]* Index Category Editor (DONE in 2.3.13)-
 * *[BACKSTAGE]* Bottom Links Configuration
 * -*[BACKSTAGE]* Google Analytics ID Configuration (DONE in 2.3.12)-
@@ -13,11 +13,12 @@
 
 2.5.0
 
-* *[FEATURE]* Favorites
-* *[MINISITE]* Minisite Manager
+* -*[FEATURE]* Favorites (DONE in 2.5.0)-
+* -*[MINISITE]* Minisite Manager (DONE in 2.5.0)-
 * *[MINISITE]* Markdown
-* *[MINISITE]* HTML
+* -*[MINISITE]* HTML (DONE in 2.5.0)-
 * *[BACKSTAGE]* Customizable Bottom Area
 * *[TWITTER]* Mobile Version
 * *[TWITTER]* Lists
-* *[BACKSTAGE]* Permission Management (Who can create topic / Who can reply / Who can read / Who can register)
+* -*[BACKSTAGE]* Permission Management (Who can create topic / Who can reply / Who can read / Who can register) (DONE in 2.5.0)-
+* -*[FEATURE] Home redirect customization (DONE in 2.5.0)-
