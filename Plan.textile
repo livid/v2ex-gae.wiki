@@ -21,4 +21,4 @@
 * *[TWITTER]* Mobile Version
 * *[TWITTER]* Lists
 * -*[BACKSTAGE]* Permission Management (Who can create topic / Who can reply / Who can read / Who can register) (DONE in 2.5.0)-
-* -*[FEATURE] Home redirect customization (DONE in 2.5.0)-
+* -*[FEATURE]* Home redirect customization (DONE in 2.5.0)-
