@@ -31,3 +31,4 @@
 * *[FEATURE]* Welcome Screen for New Install
 * *[DESIGN]* Alternate Black Top Bar
 * *[FEATURE]* Featured Nodes
+* *[FEATURE]* V2EX URL Guess
