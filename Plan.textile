@@ -29,3 +29,5 @@
 * *[FEATURE]* Savepoints
 * *[TWITTER]* Follow/Unfollow/Profile/Search
 * *[FEATURE]* Welcome Screen for New Install
+* *[DESIGN]* Alternate Black Top Bar
+* *[FEATURE]* Featured Nodes
