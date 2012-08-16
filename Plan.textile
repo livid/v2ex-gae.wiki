@@ -32,3 +32,5 @@
 * *[DESIGN]* Alternate Black Top Bar
 * *[FEATURE]* Featured Nodes
 * *[FEATURE]* V2EX URL Guess
+
+2.7.0
